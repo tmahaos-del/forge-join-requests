@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+
+[[mods]]
+modId="joinrequests"
+version="${version}"
+displayName="Join Requests"
+authors="Forge Join Requests contributors"
+displayTest="IGNORE_ALL_VERSION"
+description='''Private-server whitelist requests, operator decisions and optional waiting on the login screen.'''
+
+[[dependencies.joinrequests]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.joinrequests]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

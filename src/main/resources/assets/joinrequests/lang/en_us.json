@@ -1,0 +1,22 @@
+{
+  "joinrequests.approve": "[Approve]",
+  "joinrequests.back": "[Back]",
+  "joinrequests.count": "%s pending request(s).",
+  "joinrequests.denied": "Request declined. Reconnect to submit a new request.",
+  "joinrequests.disabled": "Requires an online-mode dedicated server with whitelist enabled and operator level 3.",
+  "joinrequests.empty": "No entries.",
+  "joinrequests.ended": "This request is no longer pending.",
+  "joinrequests.failure": "Storage error. Check the request list and whitelist before retrying.",
+  "joinrequests.full": "Queue full. Please try again later.",
+  "joinrequests.later": "Request recorded. Reconnect later to check your status.",
+  "joinrequests.list": "[Requests]",
+  "joinrequests.members": "[Members]",
+  "joinrequests.new": "New join request from %s.",
+  "joinrequests.next": "[Next]",
+  "joinrequests.reject": "[Reject]",
+  "joinrequests.remove": "[Remove]",
+  "joinrequests.removed": "Whitelist access removed.",
+  "joinrequests.saved": "Decision saved.",
+  "joinrequests.stale": "Not eligible. Refresh the list.",
+  "joinrequests.waiting": "Waiting for approval. You will join automatically."
+}

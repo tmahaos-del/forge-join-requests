@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+node scripts/check-public.mjs --history
+scanner="$(git config --get joinrequests.scanner || true)"
+if [ -n "$scanner" ]; then
+  "$scanner" git --redact=100 --no-banner --log-opts=--all .
+fi

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.joinrequests.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ServerLoginMixin"],
+  "client": ["ClientLoginMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

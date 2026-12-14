@@ -1,0 +1,22 @@
+{
+  "joinrequests.approve": "[승인]",
+  "joinrequests.back": "[이전]",
+  "joinrequests.count": "대기 중인 신청이 %s건 있습니다.",
+  "joinrequests.denied": "이전 신청이 거절됐습니다. 다시 신청하려면 재접속하세요.",
+  "joinrequests.disabled": "온라인 인증과 화이트리스트가 활성화된 전용 서버에서 권한 레벨 3 이상이 필요합니다.",
+  "joinrequests.empty": "표시할 항목이 없습니다.",
+  "joinrequests.ended": "대기 중인 신청이 종료됐습니다.",
+  "joinrequests.failure": "저장소 오류입니다. 재시도 전에 신청 목록과 화이트리스트를 확인하세요.",
+  "joinrequests.full": "신청 대기열이 가득 찼습니다. 나중에 다시 접속해 주세요.",
+  "joinrequests.later": "신청을 접수했습니다. 나중에 다시 접속해 주세요.",
+  "joinrequests.list": "[신청 목록]",
+  "joinrequests.members": "[승인 명단]",
+  "joinrequests.new": "%s 님이 가입을 신청했습니다.",
+  "joinrequests.next": "[다음]",
+  "joinrequests.reject": "[거절]",
+  "joinrequests.remove": "[승인 취소]",
+  "joinrequests.removed": "서버 접속 권한이 해제됐습니다.",
+  "joinrequests.saved": "처리 결과를 저장했습니다.",
+  "joinrequests.stale": "처리할 수 없는 대상입니다. 목록을 새로고침하세요.",
+  "joinrequests.waiting": "승인 대기 중 · 승인되면 자동으로 입장합니다."
+}
